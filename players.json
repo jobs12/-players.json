@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Elementum Filmes",
+    "type": "addon",
+    "addon_id": "plugin.video.elementum",
+    "url": "plugin://plugin.video.elementum/movies/QUERYKEY"
+  },
+  {
+    "name": "Elementum Séries",
+    "type": "addon",
+    "addon_id": "plugin.video.elementum",
+    "url": "plugin://plugin.video.elementum/shows/QUERYKEY"
+  },
+  {
+    "name": "Otaku Animes",
+    "type": "addon",
+    "addon_id": "plugin.video.otaku",
+    "url": "plugin://plugin.video.otaku/shows/QUERYKEY"
+  },
+  {
+    "name": "Dramacool Doramas",
+    "type": "addon",
+    "addon_id": "plugin.video.dramacool",
+    "url": "plugin://plugin.video.dramacool/shows/QUERYKEY"
+  }
+]
